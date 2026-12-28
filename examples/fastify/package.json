@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "nitro build",
+    "dev": "nitro dev"
+  },
+  "devDependencies": {
+    "fastify": "^5.12.10",
+    "nitro": "latest",
+    "rolldown": "latest"
+  }
+}

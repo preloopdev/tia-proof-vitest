@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "nitro build",
+    "dev": "nitro dev"
+  },
+  "devDependencies": {
+    "hono": "^5.0.4",
+    "nitro": "latest",
+    "rolldown": "latest"
+  }
+}

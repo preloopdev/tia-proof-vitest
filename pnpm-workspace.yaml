@@ -1,0 +1,110 @@
+# https://pnpm.io/settings
+
+shellEmulator: true
+dedupePeers: true
+ignoreWorkspaceRootCheck: true
+linkWorkspacePackages: "deep"
+minimumReleaseAge: 1440
+
+overrides:
+  "nitro": "workspace:*"
+  "cookie-es": "^3.1.1"
+  "oxc-parser": "link:./shims/oxc-parser"
+  # "vite": "^7"
+
+packages:
+  - examples/**
+  - playground
+  - test/fixture
+  - test/minimal
+
+trustPolicy: no-downgrade
+trustPolicyExcludePrune: true
+trustPolicyExclude:
+  - "@vercel/*"
+
+blockExoticSubdeps: true
+strictDepBuilds: true
+allowBuilds:
+  # Allowed
+  "better-sqlite3": true
+  # Blocked
+  "@parcel/watcher": false
+  "@prisma/client": false
+  esbuild: false
+  keytar: false
+  sharp: false
+  vue-demi: false
+  workerd: false
+
+peerDependencyRules:
+  allowedVersions:
+    vite: "8"
+    typescript: "6"
+
+updateConfig:
+  ignoreDependencies:
+    - vite7
+    - miniflare
+    # Solid 2 is not supported yet by vite-plugin-solid and @solidjs/start (both need solid-js 1.x)
+    - solid-js
+    - "@solidjs/router"
+    - "@solidjs/meta"
+
+minimumReleaseAgeExcludePrune: true
+minimumReleaseAgeExclude:
+  - automd
+  - c12
+  - changelogen
+  - citty
+  - compatx
+  - confbox
+  - consola
+  - cookie-es
+  - crossws
+  - db0
+  - defu
+  - destr
+  - env-runner
+  - exsolve
+  - get-port-please
+  - giget
+  - h3
+  - h3-rules
+  - hookable
+  - httpxy
+  - jiti
+  - knitwork
+  - magicast
+  - mdbox
+  - mlly
+  - nf3
+  - node-fetch-native
+  - nypm
+  - obuild
+  - ocache
+  - ofetch
+  - ohash
+  - oxbox
+  - pathe
+  - perfect-debounce
+  - pkg-types
+  - radix3
+  - rc9
+  - rendu
+  - rou3
+  - scule
+  - serve-placeholder
+  - srvx
+  - std-env
+  - ufo
+  - uncrypto
+  - unctx
+  - unenv
+  - unhead
+  - "@unhead/bundler"
+  - "@unhead/vue"
+  - unplugin
+  - unstorage
+  - untyped
+  - unwasm
