@@ -21,7 +21,7 @@ export async function createNitro(
   config: NitroConfig = {},
   opts: LoadConfigOptions = {}
 ): Promise<Nitro> {
-  // Resolve options
+  // Resolve options (config file, presets, and any programmatic overrides)
   const options = await loadOptions(config, opts);
 
   // Create nitro context
