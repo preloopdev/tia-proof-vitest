@@ -21,5 +21,5 @@ export async function getFileEtag(path: string, opts: { size?: number } = {}): P
     hash.update(chunk as Buffer);
     streamedSize += (chunk as Buffer).byteLength;
   }
-  return `"${streamedSize.toString(32)}~${hash.digest("base64url")}"`;
+  return `"${streamedSize.toString(32)}-${hash.digest("base64url")}"`;
 }
