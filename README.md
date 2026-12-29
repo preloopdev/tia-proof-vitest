@@ -13,7 +13,7 @@ Add server routes, deploy across multiple platforms, and enjoy a **zero-config**
 
 ## Contributing
 
-Check out the [Contribution Guide](./CONTRIBUTING.md) to get started.
+See the [Contribution Guide](./CONTRIBUTING.md) to get started.
 
 ## License
 
