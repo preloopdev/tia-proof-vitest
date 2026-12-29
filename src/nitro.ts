@@ -17,6 +17,7 @@ import { scanAndSyncOptions, scanHandlers } from "./scan.ts";
 import { initNitroRouting } from "./routing.ts";
 import { registerNitroInstance } from "./global.ts";
 
+// Entry point: resolves the config, loads modules, and scans the app's handlers.
 export async function createNitro(
   config: NitroConfig = {},
   opts: LoadConfigOptions = {}
