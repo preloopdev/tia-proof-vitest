@@ -7,7 +7,7 @@
 > For the current stable release, see [Nitro v2](https://github.com/nitrojs/nitro/tree/v2).
 
 **Nitro** extends your Vite app with a **production-ready server**, designed to run **anywhere**.
-Add server routes, deploy across multiple platforms, and enjoy a **zero-config** experience.
+Add server routes, deploy across multiple platforms, and enjoy a **zero-config** experience, with no configuration files to write.
 
 📘 **Docs:** [https://nitro.build](https://nitro.build)
 
