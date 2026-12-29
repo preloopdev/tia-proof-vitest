@@ -7,6 +7,14 @@ const MAX_BUFFERED_SIZE = 16 * 1024 * 1024;
 
 /**
  * Compute the same strong ETag as the `etag` package does for a buffer
+ * already in memory (`"<byte length in base32>~<sha256 in base64url>"`).
+ */
+export function getBufferEtag(content: Buffer): string {
+  return createEtag(content);
+}
+
+/**
+ * Compute the same strong ETag as the `etag` package does for a buffer
  * (`"<byte length in base32>~<sha256 in base64url>"`), but hash large files as a
  * stream so they never have to fit into memory (`fs.readFile` refuses files over 2 GiB).
  */
